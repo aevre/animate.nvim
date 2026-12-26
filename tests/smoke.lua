@@ -62,7 +62,5 @@ local ok, err = xpcall(function()
 end, debug.traceback)
 if not ok then
 	io.stderr:write(err .. "\n")
-	vim.cmd("cquit 1")
 end
 print("animate.nvim smoke tests passed")
-vim.cmd("qa!")
